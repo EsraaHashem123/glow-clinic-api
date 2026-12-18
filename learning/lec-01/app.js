@@ -1,12 +1,14 @@
-const fs= require("fs");
+const fs = require("fs");
+const path = require("path");
 
 const { studentName, courseName } = require("./data1");
 
-console.log(fs.readFileSync("./learning/lec-01/data1.js").toString());
-
-
 console.log("Student Name:", studentName);
 console.log("Course Name:", courseName);
-fs.writeFileSync("data.txt", "Hello Esraa!");
-fs.appendFileSync("data.txt", "\nWelcome to Node.js!");
 
+const filePath = path.join(__dirname, "data.txt");
+
+fs.writeFileSync(filePath, "Hello Esraa!");
+fs.appendFileSync(filePath, "\nWelcome to Node.js!");
+
+console.log(fs.readFileSync(filePath).toString());
