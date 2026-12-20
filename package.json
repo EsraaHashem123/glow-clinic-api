@@ -12,6 +12,6 @@
   "type": "commonjs",
   "dependencies": {
     "validator": "^13.15.35",
-    "yargs": "^18.2.1"
+    "yargs": "^17.7.3"
   }
 }
