@@ -9,5 +9,9 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs"
+  "type": "commonjs",
+  "dependencies": {
+    "validator": "^13.15.35",
+    "yargs": "^18.2.1"
+  }
 }
