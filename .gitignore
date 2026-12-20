@@ -1,3 +1,5 @@
 node_modules/
 .env
 learning/lec-01/data.txt
+learning/lec-03/people.json
+learning/lec-03/data20.json
